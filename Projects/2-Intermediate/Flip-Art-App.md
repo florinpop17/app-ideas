@@ -57,7 +57,7 @@ Animation' when an animation has been stopped.
 ### Animation Display Panel
 -   [ ] User can see thumbnails added in the Configuration panel displayed
 when theh 'Start Animation' button is clicked. 
--   [ ] User can see thumbnails transtion from one to the next at the rate
+-   [ ] User can see thumbnails transition from one to the next at the rate
 defined by the 'Transition Speed' slider.
 
 ## Bonus features
