@@ -4,7 +4,7 @@
 
 In the [First DB App](../1-Beginner/First-DB-App.md) you were able to learn the basics of
 how to use the IndexedDB database that's built into the browser. In Sales
-Reciepts you'll take this a step further by creating an app that records
+Receipts you'll take this a step further by creating an app that records
 point of sales receipts, presumably for subsequent balancing against cash in
 the stores cash register.
 
@@ -44,13 +44,13 @@ the item number, description, and unit price, as well as a 'Clear' and a
 -   [ ] User can click an item button to make a purchase.
 -   [ ] User can see an field displaying the total sale amount incremented as
 items are purchased.
--   [ ] User can see a reciept panel displaying the date and time of the sale,
+-   [ ] User can see a receipt panel displaying the date and time of the sale,
 as well as all items selected for purchase. This includes the item number,
 description, and unit price.
 -   [ ] User can click the 'Clear' button to clear all purchases at any time
 before checking out.
 -   [ ] User can click the 'Checkout' button to complete purchase all selected
-items. The final total purchase amount will be added to the end of the reciept
+items. The final total purchase amount will be added to the end of the receipt
 panel and all selected items will be added to the database.
 -   [ ] User can see the receipt panel cleared after all items have been added
 to the database.

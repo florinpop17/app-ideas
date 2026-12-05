@@ -63,7 +63,7 @@ class IOTMailbox {
    * Pass the current light level inside the mailbox to the users callback
    * function. The positive light levels indicate the door is open while 
    * negative levels indicate it is closed. Depending on the sampling interval 
-   * the mailbox door could be in any postion from fully closed to fully open. 
+   * the mailbox door could be in any position from fully closed to fully open. 
    * This means the light level varies from interval-to-interval.
    * @memberof IOTMailbox
    */
